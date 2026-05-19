@@ -1,0 +1,32 @@
+{
+  "name": "@makogai/extension-brand",
+  "version": "1.0.0",
+  "description": "Shared Makogai Chrome extension design system — tokens, popup shell, and docs site CSS",
+  "license": "MIT",
+  "author": "Makogai",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Makogai/extension-brand.git"
+  },
+  "keywords": [
+    "chrome-extension",
+    "design-system",
+    "css",
+    "makogai"
+  ],
+  "files": [
+    "css",
+    "scripts/build-helpers.mjs",
+    "README.md"
+  ],
+  "exports": {
+    "./tokens.css": "./css/tokens.css",
+    "./popup-base.css": "./css/popup-base.css",
+    "./popup.css": "./css/popup.css",
+    "./docs.css": "./css/docs.css",
+    "./build-helpers": "./scripts/build-helpers.mjs"
+  },
+  "scripts": {
+    "build:css": "node scripts/build-css.mjs"
+  }
+}

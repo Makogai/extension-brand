@@ -8,6 +8,20 @@ Shared CSS for [Makogai](https://github.com/Makogai) Chrome extensions — desig
 npm install @makogai/extension-brand
 ```
 
+While developing in this monorepo:
+
+```json
+"@makogai/extension-brand": "file:../packages/brand"
+```
+
+Publish (maintainers):
+
+```bash
+cd packages/brand
+npm login
+npm publish --access public
+```
+
 ## Usage
 
 ### Extension popup

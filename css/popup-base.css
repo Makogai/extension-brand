@@ -385,6 +385,103 @@ body {
   margin-bottom: 10px;
 }
 
+/* Info tab — version hero + external links */
+.info-hero {
+  margin-bottom: 14px;
+  padding: 12px 14px;
+  background: var(--gradient-primary);
+  border-radius: var(--radius-md);
+  color: var(--color-text-light);
+  box-shadow: var(--shadow-button);
+}
+
+.info-version {
+  margin: 0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.info-version span {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-transform: none;
+  display: block;
+  margin-top: 2px;
+}
+
+.info-tagline {
+  margin: 8px 0 0;
+  font-size: 12px;
+  opacity: 0.92;
+  line-height: 1.4;
+}
+
+.link-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.link-row {
+  display: grid;
+  grid-template-columns: 28px 1fr 14px;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  color: var(--color-text);
+  transition:
+    background var(--dur) var(--ease),
+    border-color var(--dur) var(--ease),
+    box-shadow var(--dur) var(--ease);
+}
+
+.link-row:hover {
+  background: var(--color-surface-soft);
+  border-color: var(--color-blue-pale);
+  box-shadow: var(--shadow-soft);
+}
+
+.link-row-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-soft);
+  color: var(--color-primary);
+}
+
+.link-row-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.link-row-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-navy);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.link-row-chevron {
+  width: 14px;
+  height: 14px;
+  color: var(--color-accent);
+  flex-shrink: 0;
+}
+
 /* Latest release highlight (not full changelog) */
 .whats-new-card {
   margin-bottom: 8px;
